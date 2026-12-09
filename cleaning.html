@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Cleaning | DataInsights</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Data<span>Insights</span></a>
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="dataset.html">Dataset</a></li>
+            <li><a class="active" href="cleaning.html">Cleaning</a></li>
+            <li><a href="questions.html">Questions</a></li>
+            <li><a href="documentation.html">Documentation</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <span class="tag">DATA PREPARATION</span>
+    <h1>Data Cleaning Process</h1>
+    <p>Identify and handle data quality issues before analysis.</p>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <h2>Cleaning Activities</h2>
+        <p>These are the checks to perform on the downloaded dataset.</p>
+    </div>
+
+    <div class="cleaning-list">
+
+        <div class="cleaning-item">
+            <span class="step-number">01</span>
+            <div>
+                <h3>Check Missing Values</h3>
+                <p>Identify empty cells in columns such as Description and CustomerID. Decide how to handle them based on their importance.</p>
+            </div>
+        </div>
+
+        <div class="cleaning-item">
+            <span class="step-number">02</span>
+            <div>
+                <h3>Remove Duplicate Records</h3>
+                <p>Check for repeated transaction rows and remove exact duplicates when appropriate.</p>
+            </div>
+        </div>
+
+        <div class="cleaning-item">
+            <span class="step-number">03</span>
+            <div>
+                <h3>Check Data Formats</h3>
+                <p>Verify that InvoiceDate is in a consistent date format and Quantity and UnitPrice contain valid numeric values.</p>
+            </div>
+        </div>
+
+        <div class="cleaning-item">
+            <span class="step-number">04</span>
+            <div>
+                <h3>Check Inconsistent Values</h3>
+                <p>Review product descriptions and country names for spelling differences or unnecessary spaces.</p>
+            </div>
+        </div>
+
+        <div class="cleaning-item">
+            <span class="step-number">05</span>
+            <div>
+                <h3>Save Cleaned Dataset</h3>
+                <p>Save the cleaned data as a separate CSV file without overwriting the original dataset.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="highlight-section">
+    <h2>Important Note</h2>
+    <p>Do not remove cancelled invoices or negative quantities automatically. First understand what those records represent.</p>
+</section>
+
+<footer>
+    <p>© 2026 DataInsights | Online Retail Data Analytics Project</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
